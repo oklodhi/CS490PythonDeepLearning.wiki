@@ -1,4 +1,4 @@
-## This is the WIKI for ICP 3 due June 18, 2020
+## This is the WIKI for ICP 5 due June 23, 2020
 
 ## Question 1
 Question 1 asked to delete all the outlier data for the GarageArea field (for the same data set in the use case: House Prices) [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_5/Question1.ipynb)
