@@ -1,4 +1,4 @@
-## This is the WIKI for ICP 3 due June 18, 2020
+## This is the WIKI for ICP 4 due June 18, 2020
 
 ## Question 1
 Question 1 asked to find a correlation between two columns of the given CVS. Since the correlation was about 54%, I would say its just relevant enough to be allowed within the data. [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_4/Question1.py)
