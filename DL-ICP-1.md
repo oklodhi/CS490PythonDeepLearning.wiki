@@ -15,6 +15,6 @@ We get the model accuracy of ![](https://github.com/oklodhi/CS490PythonDeepLearn
 
 
 ## Question 2-3
-This question asked to repeat question 1, but with the Breast Cancer dataset. [Code] (https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_1/ICP1_DL_Question2.ipynb)
+This question asked to repeat question 1, but with the Breast Cancer dataset. [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_1/ICP1_DL_Question2.ipynb)
 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_7/3.PNG)
