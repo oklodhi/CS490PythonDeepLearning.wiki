@@ -17,4 +17,14 @@ We get the model accuracy of ![](https://github.com/oklodhi/CS490PythonDeepLearn
 ## Question 2-3
 This question asked to repeat question 1, but with the Breast Cancer dataset. [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_1/ICP1_DL_Question2.ipynb)
 
-![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_7/3.PNG)
+The resulting basic accuracy is
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_1/2_basic_result.PNG)
+
+Adding a dense layer to this model gives accuracy of
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_1/2_dense_result.PNG)
+
+Here is the addition of question 3, which asked to normalize the data before feeding to the model. 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_1/2_standardScaler.PNG)
+
+And re-running the entire model with this new normalization results in the following
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_1/2_standardScaler_result.PNG)
