@@ -60,3 +60,5 @@ Source code can be found [here](https://github.com/oklodhi/CS490PythonDeepLearni
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_23.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_24.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_25.PNG)
+
+### Video Link for Q4 - https://drive.google.com/file/d/1bdgrsVGONYgja2ItvOTdN2zODVcSxjkt/view?usp=sharing
