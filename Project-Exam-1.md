@@ -39,9 +39,24 @@ Source code can be found [here](https://github.com/oklodhi/CS490PythonDeepLearni
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_4.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_5.PNG)
 
-| | With CountVectorizer | With TFIDFVectorizer |
-| ------ | ------ | ------ |
-| MultinomialNB | 0.9757847533632287 | 0.968609865470852 | 
-| Linear SVM | 0.9820627802690582 | 0.9802690582959641 | 
-| Poly SVM | 0.9408071748878923 | 0.9399103139013453 |
-| Sigmoid SVM | 0.9802690582959641 | 0.97847533632287 |
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_6.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_7.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_8.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_9.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_10.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_11.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_12.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_13.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_14.PNG)
+
+## Creating scatter plots for the data
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_15.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_16.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_17.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_18.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_19.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_20.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_21.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_23.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_24.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_25.PNG)
