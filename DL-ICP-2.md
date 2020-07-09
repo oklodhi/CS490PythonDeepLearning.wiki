@@ -24,7 +24,7 @@ As compared to the accuracy of the relu
 
 
 ## Question 4
-This question asked to eliminate the scaling and compare the accuracy of the non-scaled data. All we had to do was comment out the following 3 lines [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_2/ICP2_DL.ipynb)
+This question asked to eliminate the scaling and compare the accuracy of the non-scaled data. All we had to do was comment out the following 3 lines of code. [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_2/ICP2_DL.ipynb)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_2/Question4_1.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_2/Question4_2.PNG)
 
