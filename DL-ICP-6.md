@@ -21,6 +21,13 @@ This question asked to predict on the test data and visualize the reconstructed 
 
 ## Question 3
 The task was to repeat the same process as question 2, on the denoisening autoencoder. [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_6/ICP6_DL_Question3and4.ipynb)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/7.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/8.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/9.PNG)
+
+### Bonus Question
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/11.PNG)
+
 
 ## Question 4
 The task was to visualize the loss and accuracy plots using the history models. 
