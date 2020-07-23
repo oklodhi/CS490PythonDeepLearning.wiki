@@ -8,7 +8,7 @@
 For this question, the task was to add an additional layer to the autoencoder.  [Code](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/ICP_DL_6/ICP6_DL_Question1and2.ipynb)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/1.PNG)
 
-# Bonus Question
+### Bonus Question
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/6.PNG)
 
 ## Question 2
@@ -17,7 +17,7 @@ This question asked to predict on the test data and visualize the reconstructed 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/3.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/ICP_DL_6/4.PNG)
 
-# Bonus
+### Bonus
 
 
 ## Question 3
