@@ -11,7 +11,7 @@ This project was a group collaboration over Machine Learning modules in Python.
 | Anshit Saxena |
 | Srichakradhar Nagireddy |
 
-# Q3
+# Q5
 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_2/1.PNG)
 
