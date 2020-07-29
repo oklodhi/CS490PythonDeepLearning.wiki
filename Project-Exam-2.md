@@ -12,7 +12,7 @@ This project was a group collaboration over Machine Learning modules in Python.
 | Srichakradhar Nagireddy |
 
 # Q5
-### Video link: https://drive.google.com/file/d/12HpRwAAi08h-V1AxsuRON2hhR63QORVl/view?usp=sharing
+### Video link: https://drive.google.com/file/d/1gSgVZsze2PFfjmp-WITWKrtRRp-HOEQD/view?usp=sharing
 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_2/1.PNG)
 
