@@ -54,3 +54,6 @@ Source code for the PCA CNN can be found [here](https://github.com/oklodhi/CS490
 ### Autoencoder + CNN vs PCA + CNN 
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_2/autoencodercnnscore.PNG)
 ![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_2/pcacnnscore.PNG)
+
+
+As seen from the model accuracy and loss plots for both techniques and the final accuracy score for both, the PCA CNN resulted in a validation accuracy that was about 6% higher compared to the autoencoder cnn counterpart. This generally stays true regardless of how many times the models are and run and trained. The PCA CNN will generally do better. 
